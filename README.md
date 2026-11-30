@@ -36,7 +36,7 @@ This can result in qualified employees being overlooked and unequal promotion op
 
 ## Key Findings and Recommendations
 
-**The analysis identified awards, performance ratings and training scores as the strongest factors associated with employee promotions. Award recipients recorded a 44.02% promotion rate compared with 7.67% for non-recipients. Employees rated 5 recorded 16.36%, while those with above-average training scores recorded 13.18%. Length of service showed almost no difference in promotion rates (8.44% vs 8.58%).**
+**The analysis identified awards, performance ratings and training scores respectively as the strongest factors associated with employee promotions. Award recipients recorded a 44.02% promotion rate compared with 7.67% for non-recipients. Employees rated 5 recorded 16.36%, while those with above-average training scores recorded 13.18%. Length of service showed almost no difference in promotion rates (8.44% vs 8.58%).**
 Promotion rates also varied across *gender, departments and regions.* Women recorded a slightly higher overall rate than men (8.99% vs 8.32%), although departmental results differed.Region 4 recorded the highest regional rate at 14.45%, compared with 1.90% in Region 9.
 
 **Recommendations:**
