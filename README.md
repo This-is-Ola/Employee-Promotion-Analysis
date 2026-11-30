@@ -32,6 +32,7 @@ This can result in qualified employees being overlooked and unequal promotion op
     (D)The highest female promotion rate was in Analytics at 12.09%, while Legal recorded the lowest at 4.03%.
     (E)For men, Technology recorded the highest rate at 11.29%, while Legal had the lowest at 5.28%**
 
+<img width="1190" height="790" alt="image" src="https://github.com/user-attachments/assets/171c4212-fe3e-42ba-8e5c-4a8e9680e1ba" />
 
 ## Key Findings and Recommendations
 
